@@ -1,0 +1,6 @@
+@DFAApprochDemo_HostAddress = http://localhost:5129
+
+GET {{DFAApprochDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
